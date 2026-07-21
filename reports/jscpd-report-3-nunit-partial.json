@@ -1,0 +1,72 @@
+{
+  "statistics": {
+    "detectionDate": "2026-07-21T14:07:59.170Z",
+    "formats": {
+      "csharp": {
+        "sources": {
+          "/workspaces/cell-001/8c7ec913-37b8-40d2-bb29-ce59b7430301/b580e887-d3c3-4f7d-8cf5-cfc70fd0ef13/runs/40ad22dd-dad4-4b31-a149-8d0cfb7d5de2/source/.wb_parallel_sandboxes/d806097c-ae10-4d66-834e-a7d08f3408b1/CakeScripts/VersionParsers.cs": {
+            "lines": 13,
+            "tokens": 97,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/8c7ec913-37b8-40d2-bb29-ce59b7430301/b580e887-d3c3-4f7d-8cf5-cfc70fd0ef13/runs/40ad22dd-dad4-4b31-a149-8d0cfb7d5de2/source/.wb_parallel_sandboxes/d806097c-ae10-4d66-834e-a7d08f3408b1/CakeScripts/TestResultsParser.cs": {
+            "lines": 140,
+            "tokens": 1335,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/8c7ec913-37b8-40d2-bb29-ce59b7430301/b580e887-d3c3-4f7d-8cf5-cfc70fd0ef13/runs/40ad22dd-dad4-4b31-a149-8d0cfb7d5de2/source/.wb_parallel_sandboxes/d806097c-ae10-4d66-834e-a7d08f3408b1/CakeScripts/MinVerTool.cs": {
+            "lines": 30,
+            "tokens": 203,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 183,
+          "tokens": 1635,
+          "sources": 3,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 183,
+      "tokens": 1635,
+      "sources": 3,
+      "clones": 0,
+      "duplicatedLines": 0,
+      "duplicatedTokens": 0,
+      "percentage": 0,
+      "percentageTokens": 0,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": []
+}

@@ -1,0 +1,325 @@
+{
+  "statistics": {
+    "detectionDate": "2026-07-21T14:19:01.960Z",
+    "formats": {
+      "csharp": {
+        "sources": {
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Endpoints/Internal/Abstractions/IEndpoint.cs": {
+            "lines": 7,
+            "tokens": 63,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Services/Scripts/BookScript.cs": {
+            "lines": 18,
+            "tokens": 128,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Services/Abstractions/IBookService.cs": {
+            "lines": 12,
+            "tokens": 130,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Endpoints/Extensions/EndpointExtension.cs": {
+            "lines": 55,
+            "tokens": 404,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Data/Abstractions/IDbConnectionFactory.cs": {
+            "lines": 7,
+            "tokens": 39,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/tests/Library.Api.Tests.Integration/Factories/LibraryApiFactory.cs": {
+            "lines": 19,
+            "tokens": 155,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Validators/BookValidator.cs": {
+            "lines": 28,
+            "tokens": 207,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Services/BookService.cs": {
+            "lines": 49,
+            "tokens": 519,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Models/Book.cs": {
+            "lines": 15,
+            "tokens": 173,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Extensions/ResultExtension.cs": {
+            "lines": 21,
+            "tokens": 166,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Extensions/OpenApiConfigExtension.cs": {
+            "lines": 21,
+            "tokens": 140,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Endpoints/StatusEndpoint.cs": {
+            "lines": 57,
+            "tokens": 392,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Endpoints/LibraryEndpoint.cs": {
+            "lines": 122,
+            "tokens": 1075,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Data/SqliteConnectionFactory.cs": {
+            "lines": 14,
+            "tokens": 107,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Data/DatabaseInitializer.cs": {
+            "lines": 24,
+            "tokens": 188,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Auth/ApiKeySchemeConstants.cs": {
+            "lines": 5,
+            "tokens": 34,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Auth/ApiKeyAuthSchemeOptions.cs": {
+            "lines": 8,
+            "tokens": 57,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Auth/ApiKeyAuthHandler.cs": {
+            "lines": 39,
+            "tokens": 332,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/tests/Library.Api.Tests.Integration/ValidationError.cs": {
+            "lines": 7,
+            "tokens": 70,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/tests/Library.Api.Tests.Integration/LibraryEndpointTest.cs": {
+            "lines": 279,
+            "tokens": 2342,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 12,
+            "duplicatedTokens": 152,
+            "percentage": 4.3,
+            "percentageTokens": 6.49,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/a3bf9609-e880-469f-a994-3cbca4971ed2/17bcc908-4dcc-4ce8-bbe9-48385be12d6b/runs/b3fa3dd6-6ff6-41ba-a260-d63d1ed64109/source/.wb_parallel_sandboxes/2acd38f2-8a81-4124-a4fc-ab30d0e04e71/src/Library.Api/Program.cs": {
+            "lines": 45,
+            "tokens": 340,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 852,
+          "tokens": 7061,
+          "sources": 21,
+          "clones": 1,
+          "duplicatedLines": 6,
+          "duplicatedTokens": 76,
+          "percentage": 0.7,
+          "percentageTokens": 1.08,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 852,
+      "tokens": 7061,
+      "sources": 21,
+      "clones": 1,
+      "duplicatedLines": 6,
+      "duplicatedTokens": 76,
+      "percentage": 0.7,
+      "percentageTokens": 1.08,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "csharp",
+      "lines": 7,
+      "fragment": "books/{book.Isbn}\", book);\n        var errors = await result.Content.ReadFromJsonAsync<IEnumerable<ValidationError>>();\n        var error = errors?.FirstOrDefault();\n        \n        // Assert\n        result.StatusCode.Should().Be(HttpStatusCode.BadRequest);\n        error?.Property",
+      "tokens": 0,
+      "firstFile": {
+        "name": "tests/Library.Api.Tests.Integration/LibraryEndpointTest.cs",
+        "start": 192,
+        "end": 198,
+        "startLoc": {
+          "line": 192,
+          "column": 5,
+          "position": 1684
+        },
+        "endLoc": {
+          "line": 198,
+          "column": 8,
+          "position": 1760
+        }
+      },
+      "secondFile": {
+        "name": "tests/Library.Api.Tests.Integration/LibraryEndpointTest.cs",
+        "start": 43,
+        "end": 49,
+        "startLoc": {
+          "line": 43,
+          "column": 5,
+          "position": 347
+        },
+        "endLoc": {
+          "line": 49,
+          "column": 7,
+          "position": 422
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "duplicates": [
+    {
+      "firstFile": {
+        "end": 38,
+        "endLoc": {
+          "column": 1,
+          "line": 38,
+          "position": 779
+        },
+        "name": "src\\Billing\\AuditLogger.cs",
+        "start": 7,
+        "startLoc": {
+          "column": 22,
+          "line": 7,
+          "position": 116
+        }
+      },
+      "format": "csharp",
+      "fragment": "    public AuditLogger(string name)\n    {\n        _name = name;\n    }\n\n    public void Error(string message)\n    {\n        Write(\"ERROR\", message);\n    }\n\n    public void Warning(string message)\n    {\n        Write(\"WARN\", message);\n    }\n\n    public void Info(string message)\n    {\n        Write(\"INFO\", message);\n    }\n\n    public void Debug(string message)\n    {\n        Write(\"DEBUG\", message);\n    }\n\n    private void Write(string level, string message)\n    {\n        var timestamp = DateTime.UtcNow.ToString(\"HH:mm:ss.fff\");\n        var threadId = Environment.CurrentManagedThreadId;\n        Console.WriteLine($\"{timestamp} {level,-5} [{threadId,2}] {_name}: {message}\");\n    }\n}",
+      "lines": 32,
+      "secondFile": {
+        "end": 38,
+        "endLoc": {
+          "column": 1,
+          "line": 38,
+          "position": 778
+        },
+        "name": "src\\Orders\\OrderLogger.cs",
+        "start": 7,
+        "startLoc": {
+          "column": 22,
+          "line": 7,
+          "position": 115
+        }
+      },
+      "tokens": 114
+    },
+    {
+      "firstFile": {
+        "end": 38,
+        "endLoc": {
+          "column": 1,
+          "line": 38,
+          "position": 779
+        },
+        "name": "src\\Billing\\AuditLogger.cs",
+        "start": 7,
+        "startLoc": {
+          "column": 22,
+          "line": 7,
+          "position": 116
+        }
+      },
+      "format": "csharp",
+      "fragment": "    public AuditLogger(string name)\n    {\n        _name = name;\n    }\n\n    public void Error(string message)\n    {\n        Write(\"ERROR\", message);\n    }\n\n    public void Warning(string message)\n    {\n        Write(\"WARN\", message);\n    }\n\n    public void Info(string message)\n    {\n        Write(\"INFO\", message);\n    }\n\n    public void Debug(string message)\n    {\n        Write(\"DEBUG\", message);\n    }\n\n    private void Write(string level, string message)\n    {\n        var timestamp = DateTime.UtcNow.ToString(\"HH:mm:ss.fff\");\n        var threadId = Environment.CurrentManagedThreadId;\n        Console.WriteLine($\"{timestamp} {level,-5} [{threadId,2}] {_name}: {message}\");\n    }\n}",
+      "lines": 32,
+      "secondFile": {
+        "end": 38,
+        "endLoc": {
+          "column": 1,
+          "line": 38,
+          "position": 778
+        },
+        "name": "src\\Shared\\TraceLogger.cs",
+        "start": 7,
+        "startLoc": {
+          "column": 22,
+          "line": 7,
+          "position": 115
+        }
+      },
+      "tokens": 114
+    },
+    {
+      "firstFile": {
+        "end": 30,
+        "endLoc": {
+          "column": 1,
+          "line": 30,
+          "position": 867
+        },
+        "name": "src\\Billing\\PaymentProcessor.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 61
+        }
+      },
+      "format": "csharp",
+      "fragment": "{\n    public decimal CalculateFee(decimal amount, string currency)\n    {\n        if (amount <= 0)\n        {\n            throw new ArgumentOutOfRangeException(nameof(amount));\n        }\n\n        if (string.IsNullOrWhiteSpace(currency))\n        {\n            throw new ArgumentException(\"Currency is required\", nameof(currency));\n        }\n\n        currency = currency.ToUpperInvariant();\n        var baseFee = amount * 0.029m;\n        var fixedFee = currency == \"USD\" ? 0.30m : 0.25m;\n        var regionalFee = currency == \"EUR\" ? 0.05m : 0m;\n\n        return Math.Round(baseFee + fixedFee + regionalFee, 2);\n    }\n\n    public bool IsSupportedCurrency(string currency)\n    {\n        var supported = new[] { \"USD\", \"EUR\", \"GBP\", \"INR\" };\n        return supported.Contains(currency.ToUpperInvariant());\n    }\n}",
+      "lines": 27,
+      "secondFile": {
+        "end": 30,
+        "endLoc": {
+          "column": 1,
+          "line": 30,
+          "position": 866
+        },
+        "name": "src\\Billing\\RefundProcessor.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 60
+        }
+      },
+      "tokens": 151
+    },
+    {
+      "firstFile": {
+        "end": 30,
+        "endLoc": {
+          "column": 1,
+          "line": 30,
+          "position": 867
+        },
+        "name": "src\\Billing\\PaymentProcessor.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 61
+        }
+      },
+      "format": "csharp",
+      "fragment": "{\n    public decimal CalculateFee(decimal amount, string currency)\n    {\n        if (amount <= 0)\n        {\n            throw new ArgumentOutOfRangeException(nameof(amount));\n        }\n\n        if (string.IsNullOrWhiteSpace(currency))\n        {\n            throw new ArgumentException(\"Currency is required\", nameof(currency));\n        }\n\n        currency = currency.ToUpperInvariant();\n        var baseFee = amount * 0.029m;\n        var fixedFee = currency == \"USD\" ? 0.30m : 0.25m;\n        var regionalFee = currency == \"EUR\" ? 0.05m : 0m;\n\n        return Math.Round(baseFee + fixedFee + regionalFee, 2);\n    }\n\n    public bool IsSupportedCurrency(string currency)\n    {\n        var supported = new[] { \"USD\", \"EUR\", \"GBP\", \"INR\" };\n        return supported.Contains(currency.ToUpperInvariant());\n    }\n}",
+      "lines": 27,
+      "secondFile": {
+        "end": 30,
+        "endLoc": {
+          "column": 1,
+          "line": 30,
+          "position": 870
+        },
+        "name": "src\\Billing\\SettlementProcessor.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 64
+        }
+      },
+      "tokens": 151
+    },
+    {
+      "firstFile": {
+        "end": 37,
+        "endLoc": {
+          "column": 1,
+          "line": 37,
+          "position": 859
+        },
+        "name": "src\\Orders\\FulfillmentService.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 62
+        }
+      },
+      "format": "csharp",
+      "fragment": "{\n    public bool CanShip(string country, decimal weightKg)\n    {\n        if (string.IsNullOrWhiteSpace(country))\n        {\n            return false;\n        }\n\n        if (weightKg <= 0 || weightKg > 30)\n        {\n            return false;\n        }\n\n        var restricted = new[] { \"XX\", \"YY\" };\n        if (restricted.Contains(country.ToUpperInvariant()))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public decimal EstimateShipping(decimal weightKg, string country)\n    {\n        if (!CanShip(country, weightKg))\n        {\n            throw new InvalidOperationException(\"Shipping unavailable\");\n        }\n\n        var baseRate = 5.00m;\n        var perKg = country == \"US\" ? 1.20m : 2.50m;\n        return Math.Round(baseRate + (weightKg * perKg), 2);\n    }\n}",
+      "lines": 34,
+      "secondFile": {
+        "end": 37,
+        "endLoc": {
+          "column": 1,
+          "line": 37,
+          "position": 855
+        },
+        "name": "src\\Orders\\InvoiceService.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 58
+        }
+      },
+      "tokens": 145
+    },
+    {
+      "firstFile": {
+        "end": 37,
+        "endLoc": {
+          "column": 1,
+          "line": 37,
+          "position": 859
+        },
+        "name": "src\\Orders\\FulfillmentService.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 62
+        }
+      },
+      "format": "csharp",
+      "fragment": "{\n    public bool CanShip(string country, decimal weightKg)\n    {\n        if (string.IsNullOrWhiteSpace(country))\n        {\n            return false;\n        }\n\n        if (weightKg <= 0 || weightKg > 30)\n        {\n            return false;\n        }\n\n        var restricted = new[] { \"XX\", \"YY\" };\n        if (restricted.Contains(country.ToUpperInvariant()))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public decimal EstimateShipping(decimal weightKg, string country)\n    {\n        if (!CanShip(country, weightKg))\n        {\n            throw new InvalidOperationException(\"Shipping unavailable\");\n        }\n\n        var baseRate = 5.00m;\n        var perKg = country == \"US\" ? 1.20m : 2.50m;\n        return Math.Round(baseRate + (weightKg * perKg), 2);\n    }\n}",
+      "lines": 34,
+      "secondFile": {
+        "end": 37,
+        "endLoc": {
+          "column": 1,
+          "line": 37,
+          "position": 853
+        },
+        "name": "src\\Orders\\OrderService.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 56
+        }
+      },
+      "tokens": 145
+    },
+    {
+      "firstFile": {
+        "end": 31,
+        "endLoc": {
+          "column": 10,
+          "line": 31,
+          "position": 586
+        },
+        "name": "src\\Shared\\ValidationHelpers.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 18,
+          "line": 5,
+          "position": 88
+        }
+      },
+      "format": "csharp",
+      "fragment": "    public static bool IsValidEmail(string email)\n    {\n        if (string.IsNullOrWhiteSpace(email))\n        {\n            return false;\n        }\n\n        if (!email.Contains('@'))\n        {\n            return false;\n        }\n\n        var parts = email.Split('@');\n        if (parts.Length != 2 || parts[0].Length == 0 || parts[1].Length == 0)\n        {\n            return false;\n        }\n\n        if (!parts[1].Contains('.'))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public static bool IsValidPhone(string phone)",
+      "lines": 27,
+      "secondFile": {
+        "end": 31,
+        "endLoc": {
+          "column": 10,
+          "line": 31,
+          "position": 570
+        },
+        "name": "src\\Users\\AccountValidator.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 11,
+          "line": 5,
+          "position": 72
+        }
+      },
+      "tokens": 105
+    },
+    {
+      "firstFile": {
+        "end": 41,
+        "endLoc": {
+          "column": 1,
+          "line": 41,
+          "position": 833
+        },
+        "name": "src\\Shared\\ValidationHelpers.cs",
+        "start": 31,
+        "startLoc": {
+          "column": 18,
+          "line": 31,
+          "position": 594
+        }
+      },
+      "format": "csharp",
+      "fragment": "    public static bool IsValidPhone(string phone)\n    {\n        if (string.IsNullOrWhiteSpace(phone))\n        {\n            return false;\n        }\n\n        var digits = phone.Where(char.IsDigit).Count();\n        return digits >= 10 && digits <= 15;\n    }\n}",
+      "lines": 11,
+      "secondFile": {
+        "end": 41,
+        "endLoc": {
+          "column": 1,
+          "line": 41,
+          "position": 810
+        },
+        "name": "src\\Users\\AccountValidator.cs",
+        "start": 31,
+        "startLoc": {
+          "column": 11,
+          "line": 31,
+          "position": 571
+        }
+      },
+      "tokens": 51
+    },
+    {
+      "firstFile": {
+        "end": 41,
+        "endLoc": {
+          "column": 1,
+          "line": 41,
+          "position": 810
+        },
+        "name": "src\\Users\\AccountValidator.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 59
+        }
+      },
+      "format": "csharp",
+      "fragment": "{\n    public bool IsValidEmail(string email)\n    {\n        if (string.IsNullOrWhiteSpace(email))\n        {\n            return false;\n        }\n\n        if (!email.Contains('@'))\n        {\n            return false;\n        }\n\n        var parts = email.Split('@');\n        if (parts.Length != 2 || parts[0].Length == 0 || parts[1].Length == 0)\n        {\n            return false;\n        }\n\n        if (!parts[1].Contains('.'))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public bool IsValidPhone(string phone)\n    {\n        if (string.IsNullOrWhiteSpace(phone))\n        {\n            return false;\n        }\n\n        var digits = phone.Where(char.IsDigit).Count();\n        return digits >= 10 && digits <= 15;\n    }\n}",
+      "lines": 38,
+      "secondFile": {
+        "end": 41,
+        "endLoc": {
+          "column": 1,
+          "line": 41,
+          "position": 810
+        },
+        "name": "src\\Users\\ProfileValidator.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 59
+        }
+      },
+      "tokens": 158
+    },
+    {
+      "firstFile": {
+        "end": 41,
+        "endLoc": {
+          "column": 1,
+          "line": 41,
+          "position": 810
+        },
+        "name": "src\\Users\\AccountValidator.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 59
+        }
+      },
+      "format": "csharp",
+      "fragment": "{\n    public bool IsValidEmail(string email)\n    {\n        if (string.IsNullOrWhiteSpace(email))\n        {\n            return false;\n        }\n\n        if (!email.Contains('@'))\n        {\n            return false;\n        }\n\n        var parts = email.Split('@');\n        if (parts.Length != 2 || parts[0].Length == 0 || parts[1].Length == 0)\n        {\n            return false;\n        }\n\n        if (!parts[1].Contains('.'))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public bool IsValidPhone(string phone)\n    {\n        if (string.IsNullOrWhiteSpace(phone))\n        {\n            return false;\n        }\n\n        var digits = phone.Where(char.IsDigit).Count();\n        return digits >= 10 && digits <= 15;\n    }\n}",
+      "lines": 38,
+      "secondFile": {
+        "end": 41,
+        "endLoc": {
+          "column": 1,
+          "line": 41,
+          "position": 807
+        },
+        "name": "src\\Users\\UserValidator.cs",
+        "start": 4,
+        "startLoc": {
+          "column": 0,
+          "line": 4,
+          "position": 56
+        }
+      },
+      "tokens": 158
+    },
+    {
+      "firstFile": {
+        "end": 47,
+        "endLoc": {
+          "column": 1,
+          "line": 47,
+          "position": 1122
+        },
+        "name": "tests\\Billing.Tests\\PaymentProcessorTests.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 29,
+          "line": 5,
+          "position": 103
+        }
+      },
+      "format": "csharp",
+      "fragment": "    private PaymentProcessor _processor = new();\n\n    public void CalculateFee_ReturnsRoundedValue()\n    {\n        var fee = _processor.CalculateFee(100m, \"USD\");\n        AssertEquals(3.20m, fee);\n    }\n\n    public void CalculateFee_ThrowsForZeroAmount()\n    {\n        try\n        {\n            _processor.CalculateFee(0m, \"USD\");\n            throw new Exception(\"Expected exception\");\n        }\n        catch (ArgumentOutOfRangeException)\n        {\n            // expected\n        }\n    }\n\n    public void SupportedCurrency_AcceptsUsd()\n    {\n        var supported = _processor.IsSupportedCurrency(\"usd\");\n        AssertTrue(supported, \"USD should be supported\");\n    }\n\n    private static void AssertEquals(decimal expected, decimal actual)\n    {\n        if (expected != actual)\n        {\n            throw new Exception($\"Expected {expected} but got {actual}\");\n        }\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n}",
+      "lines": 43,
+      "secondFile": {
+        "end": 47,
+        "endLoc": {
+          "column": 1,
+          "line": 47,
+          "position": 1120
+        },
+        "name": "tests\\Billing.Tests\\RefundProcessorTests.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 28,
+          "line": 5,
+          "position": 101
+        }
+      },
+      "tokens": 150
+    },
+    {
+      "firstFile": {
+        "end": 48,
+        "endLoc": {
+          "column": 1,
+          "line": 48,
+          "position": 1159
+        },
+        "name": "tests\\Orders.Tests\\InvoiceServiceTests.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 27,
+          "line": 5,
+          "position": 98
+        }
+      },
+      "format": "csharp",
+      "fragment": "    private InvoiceService _service = new();\n\n    public void CanShip_AllowsValidUsOrder()\n    {\n        var canShip = _service.CanShip(\"US\", 2.5m);\n        AssertTrue(canShip, \"Expected shippable order\");\n    }\n\n    public void CanShip_RejectsRestrictedCountry()\n    {\n        var canShip = _service.CanShip(\"XX\", 2.5m);\n        AssertFalse(canShip, \"Expected restricted country\");\n    }\n\n    public void EstimateShipping_CalculatesUsRate()\n    {\n        var cost = _service.EstimateShipping(2m, \"US\");\n        AssertEquals(7.40m, cost);\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertFalse(bool condition, string message)\n    {\n        if (condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertEquals(decimal expected, decimal actual)\n    {\n        if (expected != actual)\n        {\n            throw new Exception($\"Expected {expected} but got {actual}\");\n        }\n    }\n}",
+      "lines": 44,
+      "secondFile": {
+        "end": 48,
+        "endLoc": {
+          "column": 1,
+          "line": 48,
+          "position": 1155
+        },
+        "name": "tests\\Orders.Tests\\OrderServiceTests.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 25,
+          "line": 5,
+          "position": 94
+        }
+      },
+      "tokens": 172
+    },
+    {
+      "firstFile": {
+        "end": 39,
+        "endLoc": {
+          "column": 5,
+          "line": 39,
+          "position": 947
+        },
+        "name": "tests\\Orders.Tests\\InvoiceServiceTests.cs",
+        "start": 22,
+        "startLoc": {
+          "column": 32,
+          "line": 22,
+          "position": 607
+        }
+      },
+      "format": "csharp",
+      "fragment": "        AssertEquals(7.40m, cost);\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertFalse(bool condition, string message)\n    {\n        if (condition)\n        {\n            throw new Exception(message);\n        }\n    }",
+      "lines": 18,
+      "secondFile": {
+        "end": 49,
+        "endLoc": {
+          "column": 5,
+          "line": 49,
+          "position": 1286
+        },
+        "name": "tests\\Users.Tests\\AccountValidatorTests.cs",
+        "start": 32,
+        "startLoc": {
+          "column": 53,
+          "line": 32,
+          "position": 946
+        }
+      },
+      "tokens": 56
+    },
+    {
+      "firstFile": {
+        "end": 50,
+        "endLoc": {
+          "column": 1,
+          "line": 50,
+          "position": 1288
+        },
+        "name": "tests\\Users.Tests\\AccountValidatorTests.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 29,
+          "line": 5,
+          "position": 101
+        }
+      },
+      "format": "csharp",
+      "fragment": "    private AccountValidator _validator = new();\n\n    public void ValidEmail_AcceptsStandardFormat()\n    {\n        var email = \"user@example.com\";\n        var isValid = _validator.IsValidEmail(email);\n        AssertTrue(isValid, \"Expected valid email\");\n    }\n\n    public void InvalidEmail_RejectsMissingAtSymbol()\n    {\n        var email = \"user.example.com\";\n        var isValid = _validator.IsValidEmail(email);\n        AssertFalse(isValid, \"Expected invalid email\");\n    }\n\n    public void ValidPhone_AcceptsTenDigits()\n    {\n        var phone = \"+1 (555) 123-4567\";\n        var isValid = _validator.IsValidPhone(phone);\n        AssertTrue(isValid, \"Expected valid phone\");\n    }\n\n    public void InvalidPhone_RejectsTooShort()\n    {\n        var phone = \"12345\";\n        var isValid = _validator.IsValidPhone(phone);\n        AssertFalse(isValid, \"Expected invalid phone\");\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertFalse(bool condition, string message)\n    {\n        if (condition)\n        {\n            throw new Exception(message);\n        }\n    }\n}",
+      "lines": 46,
+      "secondFile": {
+        "end": 50,
+        "endLoc": {
+          "column": 1,
+          "line": 50,
+          "position": 1282
+        },
+        "name": "tests\\Users.Tests\\UserValidatorTests.cs",
+        "start": 5,
+        "startLoc": {
+          "column": 26,
+          "line": 5,
+          "position": 95
+        }
+      },
+      "tokens": 176
+    }
+  ],
+  "statistics": {
+    "detectionDate": "2026-07-21T14:33:36.772Z",
+    "formats": {
+      "csharp": {
+        "clones": 14,
+        "duplicatedLines": 437,
+        "duplicatedTokens": 1846,
+        "lines": 769,
+        "newClones": 0,
+        "newDuplicatedLines": 0,
+        "percentage": 56.827048114434334,
+        "percentageTokens": 60.189109879360934,
+        "sources": 19,
+        "tokens": 3067
+      }
+    },
+    "total": {
+      "clones": 14,
+      "duplicatedLines": 437,
+      "duplicatedTokens": 1846,
+      "lines": 769,
+      "newClones": 0,
+      "newDuplicatedLines": 0,
+      "percentage": 56.827048114434334,
+      "percentageTokens": 60.189109879360934,
+      "sources": 19,
+      "tokens": 3067
+    }
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "statistics": {
+    "detectionDate": "2026-07-21T14:37:06.658Z",
+    "formats": {
+      "csharp": {
+        "sources": {
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/tests/Users.Tests/UserValidatorTests.cs": {
+            "lines": 49,
+            "tokens": 337,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 64,
+            "duplicatedTokens": 423,
+            "percentage": 130.61,
+            "percentageTokens": 125.52,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/tests/Users.Tests/AccountValidatorTests.cs": {
+            "lines": 49,
+            "tokens": 337,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 45,
+            "duplicatedTokens": 314,
+            "percentage": 91.84,
+            "percentageTokens": 93.18,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/tests/Orders.Tests/OrderServiceTests.cs": {
+            "lines": 47,
+            "tokens": 324,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 62,
+            "duplicatedTokens": 410,
+            "percentage": 131.91,
+            "percentageTokens": 126.54,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/tests/Orders.Tests/InvoiceServiceTests.cs": {
+            "lines": 47,
+            "tokens": 324,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 43,
+            "duplicatedTokens": 301,
+            "percentage": 91.49,
+            "percentageTokens": 92.9,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/tests/Billing.Tests/RefundProcessorTests.cs": {
+            "lines": 46,
+            "tokens": 290,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 42,
+            "duplicatedTokens": 267,
+            "percentage": 91.3,
+            "percentageTokens": 92.07,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/tests/Billing.Tests/PaymentProcessorTests.cs": {
+            "lines": 46,
+            "tokens": 290,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 42,
+            "duplicatedTokens": 267,
+            "percentage": 91.3,
+            "percentageTokens": 92.07,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Users/UserValidator.cs": {
+            "lines": 40,
+            "tokens": 270,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 100,
+            "duplicatedTokens": 684,
+            "percentage": 250,
+            "percentageTokens": 253.33,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Users/ProfileValidator.cs": {
+            "lines": 40,
+            "tokens": 270,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 37,
+            "duplicatedTokens": 256,
+            "percentage": 92.5,
+            "percentageTokens": 94.81,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Users/AccountValidator.cs": {
+            "lines": 40,
+            "tokens": 270,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 37,
+            "duplicatedTokens": 256,
+            "percentage": 92.5,
+            "percentageTokens": 94.81,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Shared/ValidationHelpers.cs": {
+            "lines": 40,
+            "tokens": 276,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 26,
+            "duplicatedTokens": 172,
+            "percentage": 65,
+            "percentageTokens": 62.32,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Shared/TraceLogger.cs": {
+            "lines": 37,
+            "tokens": 230,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 62,
+            "duplicatedTokens": 398,
+            "percentage": 167.57,
+            "percentageTokens": 173.04,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Orders/OrderService.cs": {
+            "lines": 36,
+            "tokens": 267,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 66,
+            "duplicatedTokens": 506,
+            "percentage": 183.33,
+            "percentageTokens": 189.51,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Orders/OrderLogger.cs": {
+            "lines": 37,
+            "tokens": 230,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 31,
+            "duplicatedTokens": 199,
+            "percentage": 83.78,
+            "percentageTokens": 86.52,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Orders/InvoiceService.cs": {
+            "lines": 36,
+            "tokens": 267,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 33,
+            "duplicatedTokens": 253,
+            "percentage": 91.67,
+            "percentageTokens": 94.76,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Orders/FulfillmentService.cs": {
+            "lines": 36,
+            "tokens": 267,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 33,
+            "duplicatedTokens": 253,
+            "percentage": 91.67,
+            "percentageTokens": 94.76,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Billing/SettlementProcessor.cs": {
+            "lines": 29,
+            "tokens": 266,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 52,
+            "duplicatedTokens": 504,
+            "percentage": 179.31,
+            "percentageTokens": 189.47,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Billing/RefundProcessor.cs": {
+            "lines": 29,
+            "tokens": 266,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 26,
+            "duplicatedTokens": 252,
+            "percentage": 89.66,
+            "percentageTokens": 94.74,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Billing/PaymentProcessor.cs": {
+            "lines": 29,
+            "tokens": 266,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 26,
+            "duplicatedTokens": 252,
+            "percentage": 89.66,
+            "percentageTokens": 94.74,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/b0fa3638-13bf-4a01-88b6-d60dba67e7d2/6c45c25d-12a5-4288-9cbd-7a2b1df8dc20/runs/a162781f-3c12-4bdf-bcc7-ece53a4f604c/source/.wb_parallel_sandboxes/183b836a-d597-4b69-b664-9c50a2057860/src/Billing/AuditLogger.cs": {
+            "lines": 37,
+            "tokens": 230,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 31,
+            "duplicatedTokens": 199,
+            "percentage": 83.78,
+            "percentageTokens": 86.52,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 750,
+          "tokens": 5277,
+          "sources": 19,
+          "clones": 13,
+          "duplicatedLines": 429,
+          "duplicatedTokens": 3083,
+          "percentage": 57.2,
+          "percentageTokens": 58.42,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 750,
+      "tokens": 5277,
+      "sources": 19,
+      "clones": 13,
+      "duplicatedLines": 429,
+      "duplicatedTokens": 3083,
+      "percentage": 57.2,
+      "percentageTokens": 58.42,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "csharp",
+      "lines": 46,
+      "fragment": "_validator = new();\n\n    public void ValidEmail_AcceptsStandardFormat()\n    {\n        var email = \"user@example.com\";\n        var isValid = _validator.IsValidEmail(email);\n        AssertTrue(isValid, \"Expected valid email\");\n    }\n\n    public void InvalidEmail_RejectsMissingAtSymbol()\n    {\n        var email = \"user.example.com\";\n        var isValid = _validator.IsValidEmail(email);\n        AssertFalse(isValid, \"Expected invalid email\");\n    }\n\n    public void ValidPhone_AcceptsTenDigits()\n    {\n        var phone = \"+1 (555) 123-4567\";\n        var isValid = _validator.IsValidPhone(phone);\n        AssertTrue(isValid, \"Expected valid phone\");\n    }\n\n    public void InvalidPhone_RejectsTooShort()\n    {\n        var phone = \"12345\";\n        var isValid = _validator.IsValidPhone(phone);\n        AssertFalse(isValid, \"Expected invalid phone\");\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertFalse(bool condition, string message)\n    {\n        if (condition)\n        {\n            throw new Exception(message);\n        }\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "tests/Users.Tests/AccountValidatorTests.cs",
+        "start": 5,
+        "end": 50,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 23
+        },
+        "endLoc": {
+          "line": 50,
+          "column": 2,
+          "position": 337
+        }
+      },
+      "secondFile": {
+        "name": "tests/Users.Tests/UserValidatorTests.cs",
+        "start": 5,
+        "end": 50,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 23
+        },
+        "endLoc": {
+          "line": 50,
+          "column": 2,
+          "position": 337
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 20,
+      "fragment": ");\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertFalse(bool condition, string message)\n    {\n        if (condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private",
+      "tokens": 0,
+      "firstFile": {
+        "name": "tests/Orders.Tests/OrderServiceTests.cs",
+        "start": 22,
+        "end": 41,
+        "startLoc": {
+          "line": 22,
+          "column": 5,
+          "position": 162
+        },
+        "endLoc": {
+          "line": 41,
+          "column": 8,
+          "position": 271
+        }
+      },
+      "secondFile": {
+        "name": "tests/Users.Tests/UserValidatorTests.cs",
+        "start": 32,
+        "end": 50,
+        "startLoc": {
+          "line": 32,
+          "column": 25,
+          "position": 230
+        },
+        "endLoc": {
+          "line": 50,
+          "column": 2,
+          "position": 337
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 44,
+      "fragment": "_service = new();\n\n    public void CanShip_AllowsValidUsOrder()\n    {\n        var canShip = _service.CanShip(\"US\", 2.5m);\n        AssertTrue(canShip, \"Expected shippable order\");\n    }\n\n    public void CanShip_RejectsRestrictedCountry()\n    {\n        var canShip = _service.CanShip(\"XX\", 2.5m);\n        AssertFalse(canShip, \"Expected restricted country\");\n    }\n\n    public void EstimateShipping_CalculatesUsRate()\n    {\n        var cost = _service.EstimateShipping(2m, \"US\");\n        AssertEquals(7.40m, cost);\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertFalse(bool condition, string message)\n    {\n        if (condition)\n        {\n            throw new Exception(message);\n        }\n    }\n\n    private static void AssertEquals(decimal expected, decimal actual)\n    {\n        if (expected != actual)\n        {\n            throw new Exception($\"Expected {expected} but got {actual}\");\n        }\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "tests/Orders.Tests/InvoiceServiceTests.cs",
+        "start": 5,
+        "end": 48,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 23
+        },
+        "endLoc": {
+          "line": 48,
+          "column": 2,
+          "position": 324
+        }
+      },
+      "secondFile": {
+        "name": "tests/Orders.Tests/OrderServiceTests.cs",
+        "start": 5,
+        "end": 48,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 23
+        },
+        "endLoc": {
+          "line": 48,
+          "column": 2,
+          "position": 324
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 43,
+      "fragment": "_processor = new();\n\n    public void CalculateFee_ReturnsRoundedValue()\n    {\n        var fee = _processor.CalculateFee(100m, \"USD\");\n        AssertEquals(3.20m, fee);\n    }\n\n    public void CalculateFee_ThrowsForZeroAmount()\n    {\n        try\n        {\n            _processor.CalculateFee(0m, \"USD\");\n            throw new Exception(\"Expected exception\");\n        }\n        catch (ArgumentOutOfRangeException)\n        {\n            // expected\n        }\n    }\n\n    public void SupportedCurrency_AcceptsUsd()\n    {\n        var supported = _processor.IsSupportedCurrency(\"usd\");\n        AssertTrue(supported, \"USD should be supported\");\n    }\n\n    private static void AssertEquals(decimal expected, decimal actual)\n    {\n        if (expected != actual)\n        {\n            throw new Exception($\"Expected {expected} but got {actual}\");\n        }\n    }\n\n    private static void AssertTrue(bool condition, string message)\n    {\n        if (!condition)\n        {\n            throw new Exception(message);\n        }\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "tests/Billing.Tests/PaymentProcessorTests.cs",
+        "start": 5,
+        "end": 47,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 23
+        },
+        "endLoc": {
+          "line": 47,
+          "column": 2,
+          "position": 290
+        }
+      },
+      "secondFile": {
+        "name": "tests/Billing.Tests/RefundProcessorTests.cs",
+        "start": 5,
+        "end": 47,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 23
+        },
+        "endLoc": {
+          "line": 47,
+          "column": 2,
+          "position": 290
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 38,
+      "fragment": "{\n    public bool IsValidEmail(string email)\n    {\n        if (string.IsNullOrWhiteSpace(email))\n        {\n            return false;\n        }\n\n        if (!email.Contains('@'))\n        {\n            return false;\n        }\n\n        var parts = email.Split('@');\n        if (parts.Length != 2 || parts[0].Length == 0 || parts[1].Length == 0)\n        {\n            return false;\n        }\n\n        if (!parts[1].Contains('.'))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public bool IsValidPhone(string phone)\n    {\n        if (string.IsNullOrWhiteSpace(phone))\n        {\n            return false;\n        }\n\n        var digits = phone.Where(char.IsDigit).Count();\n        return digits >= 10 && digits <= 15;\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Users/ProfileValidator.cs",
+        "start": 4,
+        "end": 41,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 41,
+          "column": 2,
+          "position": 270
+        }
+      },
+      "secondFile": {
+        "name": "src/Users/UserValidator.cs",
+        "start": 4,
+        "end": 41,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 41,
+          "column": 2,
+          "position": 270
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 38,
+      "fragment": "{\n    public bool IsValidEmail(string email)\n    {\n        if (string.IsNullOrWhiteSpace(email))\n        {\n            return false;\n        }\n\n        if (!email.Contains('@'))\n        {\n            return false;\n        }\n\n        var parts = email.Split('@');\n        if (parts.Length != 2 || parts[0].Length == 0 || parts[1].Length == 0)\n        {\n            return false;\n        }\n\n        if (!parts[1].Contains('.'))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public bool IsValidPhone(string phone)\n    {\n        if (string.IsNullOrWhiteSpace(phone))\n        {\n            return false;\n        }\n\n        var digits = phone.Where(char.IsDigit).Count();\n        return digits >= 10 && digits <= 15;\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Users/AccountValidator.cs",
+        "start": 4,
+        "end": 41,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 41,
+          "column": 2,
+          "position": 270
+        }
+      },
+      "secondFile": {
+        "name": "src/Users/UserValidator.cs",
+        "start": 4,
+        "end": 41,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 41,
+          "column": 2,
+          "position": 270
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 27,
+      "fragment": "bool IsValidEmail(string email)\n    {\n        if (string.IsNullOrWhiteSpace(email))\n        {\n            return false;\n        }\n\n        if (!email.Contains('@'))\n        {\n            return false;\n        }\n\n        var parts = email.Split('@');\n        if (parts.Length != 2 || parts[0].Length == 0 || parts[1].Length == 0)\n        {\n            return false;\n        }\n\n        if (!parts[1].Contains('.'))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public static",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Shared/ValidationHelpers.cs",
+        "start": 5,
+        "end": 31,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 23
+        },
+        "endLoc": {
+          "line": 31,
+          "column": 7,
+          "position": 195
+        }
+      },
+      "secondFile": {
+        "name": "src/Users/UserValidator.cs",
+        "start": 5,
+        "end": 31,
+        "startLoc": {
+          "line": 5,
+          "column": 2,
+          "position": 19
+        },
+        "endLoc": {
+          "line": 31,
+          "column": 5,
+          "position": 191
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 32,
+      "fragment": "(string name)\n    {\n        _name = name;\n    }\n\n    public void Error(string message)\n    {\n        Write(\"ERROR\", message);\n    }\n\n    public void Warning(string message)\n    {\n        Write(\"WARN\", message);\n    }\n\n    public void Info(string message)\n    {\n        Write(\"INFO\", message);\n    }\n\n    public void Debug(string message)\n    {\n        Write(\"DEBUG\", message);\n    }\n\n    private void Write(string level, string message)\n    {\n        var timestamp = DateTime.UtcNow.ToString(\"HH:mm:ss.fff\");\n        var threadId = Environment.CurrentManagedThreadId;\n        Console.WriteLine($\"{timestamp} {level,-5} [{threadId,2}] {_name}: {message}\");\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Orders/OrderLogger.cs",
+        "start": 7,
+        "end": 38,
+        "startLoc": {
+          "line": 7,
+          "column": 12,
+          "position": 31
+        },
+        "endLoc": {
+          "line": 38,
+          "column": 2,
+          "position": 230
+        }
+      },
+      "secondFile": {
+        "name": "src/Shared/TraceLogger.cs",
+        "start": 7,
+        "end": 38,
+        "startLoc": {
+          "line": 7,
+          "column": 12,
+          "position": 31
+        },
+        "endLoc": {
+          "line": 38,
+          "column": 2,
+          "position": 230
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 34,
+      "fragment": "{\n    public bool CanShip(string country, decimal weightKg)\n    {\n        if (string.IsNullOrWhiteSpace(country))\n        {\n            return false;\n        }\n\n        if (weightKg <= 0 || weightKg > 30)\n        {\n            return false;\n        }\n\n        var restricted = new[] { \"XX\", \"YY\" };\n        if (restricted.Contains(country.ToUpperInvariant()))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public decimal EstimateShipping(decimal weightKg, string country)\n    {\n        if (!CanShip(country, weightKg))\n        {\n            throw new InvalidOperationException(\"Shipping unavailable\");\n        }\n\n        var baseRate = 5.00m;\n        var perKg = country == \"US\" ? 1.20m : 2.50m;\n        return Math.Round(baseRate + (weightKg * perKg), 2);\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Orders/InvoiceService.cs",
+        "start": 4,
+        "end": 37,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 2,
+          "position": 267
+        }
+      },
+      "secondFile": {
+        "name": "src/Orders/OrderService.cs",
+        "start": 4,
+        "end": 37,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 2,
+          "position": 267
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 34,
+      "fragment": "{\n    public bool CanShip(string country, decimal weightKg)\n    {\n        if (string.IsNullOrWhiteSpace(country))\n        {\n            return false;\n        }\n\n        if (weightKg <= 0 || weightKg > 30)\n        {\n            return false;\n        }\n\n        var restricted = new[] { \"XX\", \"YY\" };\n        if (restricted.Contains(country.ToUpperInvariant()))\n        {\n            return false;\n        }\n\n        return true;\n    }\n\n    public decimal EstimateShipping(decimal weightKg, string country)\n    {\n        if (!CanShip(country, weightKg))\n        {\n            throw new InvalidOperationException(\"Shipping unavailable\");\n        }\n\n        var baseRate = 5.00m;\n        var perKg = country == \"US\" ? 1.20m : 2.50m;\n        return Math.Round(baseRate + (weightKg * perKg), 2);\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Orders/FulfillmentService.cs",
+        "start": 4,
+        "end": 37,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 2,
+          "position": 267
+        }
+      },
+      "secondFile": {
+        "name": "src/Orders/OrderService.cs",
+        "start": 4,
+        "end": 37,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 2,
+          "position": 267
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 27,
+      "fragment": "{\n    public decimal CalculateFee(decimal amount, string currency)\n    {\n        if (amount <= 0)\n        {\n            throw new ArgumentOutOfRangeException(nameof(amount));\n        }\n\n        if (string.IsNullOrWhiteSpace(currency))\n        {\n            throw new ArgumentException(\"Currency is required\", nameof(currency));\n        }\n\n        currency = currency.ToUpperInvariant();\n        var baseFee = amount * 0.029m;\n        var fixedFee = currency == \"USD\" ? 0.30m : 0.25m;\n        var regionalFee = currency == \"EUR\" ? 0.05m : 0m;\n\n        return Math.Round(baseFee + fixedFee + regionalFee, 2);\n    }\n\n    public bool IsSupportedCurrency(string currency)\n    {\n        var supported = new[] { \"USD\", \"EUR\", \"GBP\", \"INR\" };\n        return supported.Contains(currency.ToUpperInvariant());\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Billing/RefundProcessor.cs",
+        "start": 4,
+        "end": 30,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 30,
+          "column": 2,
+          "position": 266
+        }
+      },
+      "secondFile": {
+        "name": "src/Billing/SettlementProcessor.cs",
+        "start": 4,
+        "end": 30,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 30,
+          "column": 2,
+          "position": 266
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 27,
+      "fragment": "{\n    public decimal CalculateFee(decimal amount, string currency)\n    {\n        if (amount <= 0)\n        {\n            throw new ArgumentOutOfRangeException(nameof(amount));\n        }\n\n        if (string.IsNullOrWhiteSpace(currency))\n        {\n            throw new ArgumentException(\"Currency is required\", nameof(currency));\n        }\n\n        currency = currency.ToUpperInvariant();\n        var baseFee = amount * 0.029m;\n        var fixedFee = currency == \"USD\" ? 0.30m : 0.25m;\n        var regionalFee = currency == \"EUR\" ? 0.05m : 0m;\n\n        return Math.Round(baseFee + fixedFee + regionalFee, 2);\n    }\n\n    public bool IsSupportedCurrency(string currency)\n    {\n        var supported = new[] { \"USD\", \"EUR\", \"GBP\", \"INR\" };\n        return supported.Contains(currency.ToUpperInvariant());\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Billing/PaymentProcessor.cs",
+        "start": 4,
+        "end": 30,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 30,
+          "column": 2,
+          "position": 266
+        }
+      },
+      "secondFile": {
+        "name": "src/Billing/SettlementProcessor.cs",
+        "start": 4,
+        "end": 30,
+        "startLoc": {
+          "line": 4,
+          "column": 1,
+          "position": 14
+        },
+        "endLoc": {
+          "line": 30,
+          "column": 2,
+          "position": 266
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 32,
+      "fragment": "(string name)\n    {\n        _name = name;\n    }\n\n    public void Error(string message)\n    {\n        Write(\"ERROR\", message);\n    }\n\n    public void Warning(string message)\n    {\n        Write(\"WARN\", message);\n    }\n\n    public void Info(string message)\n    {\n        Write(\"INFO\", message);\n    }\n\n    public void Debug(string message)\n    {\n        Write(\"DEBUG\", message);\n    }\n\n    private void Write(string level, string message)\n    {\n        var timestamp = DateTime.UtcNow.ToString(\"HH:mm:ss.fff\");\n        var threadId = Environment.CurrentManagedThreadId;\n        Console.WriteLine($\"{timestamp} {level,-5} [{threadId,2}] {_name}: {message}\");\n    }\n}",
+      "tokens": 0,
+      "firstFile": {
+        "name": "src/Billing/AuditLogger.cs",
+        "start": 7,
+        "end": 38,
+        "startLoc": {
+          "line": 7,
+          "column": 12,
+          "position": 31
+        },
+        "endLoc": {
+          "line": 38,
+          "column": 2,
+          "position": 230
+        }
+      },
+      "secondFile": {
+        "name": "src/Shared/TraceLogger.cs",
+        "start": 7,
+        "end": 38,
+        "startLoc": {
+          "line": 7,
+          "column": 12,
+          "position": 31
+        },
+        "endLoc": {
+          "line": 38,
+          "column": 2,
+          "position": 230
+        }
+      }
+    }
+  ]
+}

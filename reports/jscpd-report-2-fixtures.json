@@ -1,0 +1,133 @@
+{
+  "statistics": {
+    "detectionDate": "2026-07-21T13:51:13.315Z",
+    "formats": {
+      "csharp": {
+        "sources": {
+          "/workspaces/cell-001/db3280f0-b9b3-4118-90ed-a1755e53f61d/9ec44c10-8d6f-4698-b11f-39970c40f1b6/runs/035496d6-d4b2-44f3-9084-156de7fde340/source/.wb_parallel_sandboxes/512b1fb6-8a32-4218-ab9a-384765326758/fixtures/clike/file2.cs": {
+            "lines": 174,
+            "tokens": 923,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 176,
+            "duplicatedTokens": 928,
+            "percentage": 101.15,
+            "percentageTokens": 100.54,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "/workspaces/cell-001/db3280f0-b9b3-4118-90ed-a1755e53f61d/9ec44c10-8d6f-4698-b11f-39970c40f1b6/runs/035496d6-d4b2-44f3-9084-156de7fde340/source/.wb_parallel_sandboxes/512b1fb6-8a32-4218-ab9a-384765326758/fixtures/clike/file1.cs": {
+            "lines": 184,
+            "tokens": 968,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 176,
+            "duplicatedTokens": 928,
+            "percentage": 95.65,
+            "percentageTokens": 95.87,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 358,
+          "tokens": 1891,
+          "sources": 2,
+          "clones": 2,
+          "duplicatedLines": 176,
+          "duplicatedTokens": 928,
+          "percentage": 49.16,
+          "percentageTokens": 49.07,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 358,
+      "tokens": 1891,
+      "sources": 2,
+      "clones": 2,
+      "duplicatedLines": 176,
+      "duplicatedTokens": 928,
+      "percentage": 49.16,
+      "percentageTokens": 49.07,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "csharp",
+      "lines": 95,
+      "fragment": "// ***********************************************************************\n// Copyright (c) 2008-2013 Charlie Poole\n//\n// Permission is hereby granted, free of charge, to any person obtaining\n// a copy of this software and associated documentation files (the\n// \"Software\"), to deal in the Software without restriction, including\n// without limitation the rights to use, copy, modify, merge, publish,\n// distribute, sublicense, and/or sell copies of the Software, and to\n// permit persons to whom the Software is furnished to do so, subject to\n// the following conditions:\n//\n// The above copyright notice and this permission notice shall be\n// included in all copies or substantial portions of the Software.\n//\n// THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\n// EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\n// MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\n// NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\n// LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\n// OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\n// WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n// ***********************************************************************\n\nusing System;\nusing System.IO;\n\n#if NUNIT_ENGINE\nnamespace NUnit.Engine.Internal\n#elif NUNIT_FRAMEWORK\nnamespace NUnit.Framework.Internal\n#else\nnamespace NUnit.Common\n#endif\n{\n    /// <summary>\n    /// Provides internal logging to the NUnit framework\n    /// </summary>\n    public class Logger : ILogger\n    {\n        private readonly static string TIME_FMT = \"HH:mm:ss.fff\";\n        private readonly static string TRACE_FMT = \"{0} {1,-5} [{2,2}] {3}: {4}\";\n\n        private string name;\n        private string fullname;\n        private InternalTraceLevel maxLevel;\n        private TextWriter writer;\n\n        /// <summary>\n        /// Initializes a new instance of the <see cref=\"Logger\"/> class.\n        /// </summary>\n        /// <param name=\"name\">The name.</param>\n        /// <param name=\"level\">The log level.</param>\n        /// <param name=\"writer\">The writer where logs are sent.</param>\n        public Logger(string name, InternalTraceLevel level, TextWriter writer)\n        {\n            this.maxLevel = level;\n            this.writer = writer;\n            this.fullname = this.name = name;\n            int index = fullname.LastIndexOf('.');\n            if (index >= 0)\n                this.name = fullname.Substring(index + 1);\n        }\n\n        #region Error\n        /// <summary>\n        /// Logs the message at error level.\n        /// </summary>\n        /// <param name=\"message\">The message.</param>\n        public void Error(string message)\n        {\n            Log(InternalTraceLevel.Error, message);\n        }\n\n        /// <summary>\n        /// Logs the message at error level.\n        /// </summary>\n        /// <param name=\"message\">The message.</param>\n        /// <param name=\"args\">The message arguments.</param>\n        public void Error(string message, params object[] args)\n        {\n            Log(InternalTraceLevel.Error, message, args);\n        }\n\n        //public void Error(string message, Exception ex)\n        //{\n        //    if (service.Level >= InternalTraceLevel.Error)\n        //    {\n        //        service.Log(InternalTraceLevel.Error, message, name, ex);\n        //    }\n        //}\n        #endregion\n\n   ",
+      "tokens": 0,
+      "firstFile": {
+        "name": "fixtures/clike/file1.cs",
+        "start": 1,
+        "end": 95,
+        "startLoc": {
+          "line": 1,
+          "column": 1,
+          "position": 0
+        },
+        "endLoc": {
+          "line": 95,
+          "column": 36,
+          "position": 434
+        }
+      },
+      "secondFile": {
+        "name": "fixtures/clike/file2.cs",
+        "start": 1,
+        "end": 94,
+        "startLoc": {
+          "line": 1,
+          "column": 1,
+          "position": 0
+        },
+        "endLoc": {
+          "line": 94,
+          "column": 39,
+          "position": 432
+        }
+      }
+    },
+    {
+      "format": "csharp",
+      "lines": 83,
+      "fragment": "e)\n        {\n            Log(InternalTraceLevel.Warning, message);\n        }\n\n        /// <summary>\n        /// Logs the message at warning level.\n        /// </summary>\n        /// <param name=\"message\">The message.</param>\n        /// <param name=\"args\">The message arguments.</param>\n        public void Warning(string message, params object[] args)\n        {\n            Log(InternalTraceLevel.Warning, message, args);\n        }\n        #endregion\n\n        #region Info\n        /// <summary>\n        /// Logs the message at info level.\n        /// </summary>\n        /// <param name=\"message\">The message.</param>\n        public void Info(string message)\n        {\n            Log(InternalTraceLevel.Info, message);\n        }\n\n        /// <summary>\n        /// Logs the message at info level.\n        /// </summary>\n        /// <param name=\"message\">The message.</param>\n        /// <param name=\"args\">The message arguments.</param>\n        public void Info(string message, params object[] args)\n        {\n            Log(InternalTraceLevel.Info, message, args);\n        }\n        #endregion\n\n        #region Debug\n        /// <summary>\n        /// Logs the message at debug level.\n        /// </summary>\n        /// <param name=\"message\">The message.</param>\n        public void Debug(string message)\n        {\n            Log(InternalTraceLevel.Verbose, message);\n        }\n\n        /// <summary>\n        /// Logs the message at debug level.\n        /// </summary>\n        /// <param name=\"message\">The message.</param>\n        /// <param name=\"args\">The message arguments.</param>\n        public void Debug(string message, params object[] args)\n        {\n            Log(InternalTraceLevel.Verbose, message, args);\n        }\n        #endregion\n\n        #region Helper Methods\n        private void Log(InternalTraceLevel level, string message)\n        {\n            if (writer != null && this.maxLevel >= level)\n                WriteLog(level, message);\n        }\n\n        private void Log(InternalTraceLevel level, string format, params object[] args)\n        {\n            if (this.maxLevel >= level)\n                WriteLog(level, string.Format( format, args ) );\n        }\n\n        private void WriteLog(InternalTraceLevel level, string message)\n        {\n            writer.WriteLine(TRACE_FMT,\n                DateTime.Now.ToString(TIME_FMT),\n                level == InternalTraceLevel.Verbose ? \"Debug\" : level.ToString(),\n#if PORTABLE\n                System.E",
+      "tokens": 0,
+      "firstFile": {
+        "name": "fixtures/clike/file1.cs",
+        "start": 103,
+        "end": 185,
+        "startLoc": {
+          "line": 103,
+          "column": 9,
+          "position": 474
+        },
+        "endLoc": {
+          "line": 185,
+          "column": 2,
+          "position": 968
+        }
+      },
+      "secondFile": {
+        "name": "fixtures/clike/file2.cs",
+        "start": 93,
+        "end": 175,
+        "startLoc": {
+          "line": 93,
+          "column": 9,
+          "position": 429
+        },
+        "endLoc": {
+          "line": 175,
+          "column": 2,
+          "position": 923
+        }
+      }
+    }
+  ]
+}
