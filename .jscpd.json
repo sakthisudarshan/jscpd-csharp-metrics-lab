@@ -1,0 +1,10 @@
+{
+  "minLines": 5,
+  "minTokens": 50,
+  "formats": ["csharp"],
+  "ignore": [
+    "**/bin/**",
+    "**/obj/**"
+  ],
+  "reporters": ["json", "html", "console"]
+}
